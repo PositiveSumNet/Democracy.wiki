@@ -14,13 +14,13 @@ These FAQs will help non-coding PSN friends understand more about GitHub.
 1. **What Is GitHub?** GitHub, using Git,  is a cloud-based website service primarily focused on supporting  software developers in storing and managing code. Through Version Control features, developer-teams can track and control changes to their code.
 1. **What Is Version Control?** Version control systems (VCS) are software tools that assist development teams in managing changes to their source code projects over time.
 1. **What is GitHub’s signature strength?** Github allows developers from anywhere to collaborate. The platform supports participation and knowledge sharing to benefit a project community.
-1. **How can OSINT researchers affiliated with PSN use GitHub?**
-1.** How much does GitHub cost? ** For individuals work, a GitHub personal account is free; , you may collaborate with an infinite number of people on an unlimited number of public repositories with a full feature set and an unlimited number of private repositories with a limited feature set. The Team plan on Github starts at 4 per user per year.
+1. **How can OSINT researchers affiliated with PSN use GitHub? _NEEDS TEST_
+1. **How much does GitHub cost?** _For individuals work, a GitHub personal account is free; , you may collaborate with an infinite number of people on an unlimited number of public repositories with a full feature set and an unlimited number of private repositories with a limited feature set. The Team plan on Github starts at 4 per user per year._ REALLY RUFF
 
 
 **LONGER DEF**:  What is Github (https://github.com/)?
 
-First, git+hub: [Git](https://git-scm.com/), a distributed version control system, is an open-source development operations (dev-ops) tool. This tool permits source code management. Git -- more on the name later -- was originally authored by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) (2005). From 2005 forward, [Junio Hamano ](https://github.com/gitster)is the core maintainer. As a distributed version control system, Git directories on any computer are a full-fledged repository (complete history and full version-tracking abilities) that is independent of both network access or a central server. Git is free and open-source software, distributed under a [General Public License ](https://www.gnu.org/licenses/gpl-3.0.en.html)(GPL). Such licenses offer the famous four freedoms for users to:
+**First,** git+hub: [Git](https://git-scm.com/), a distributed version control system, is an open-source development operations (dev-ops) tool. This tool permits source code management. Git -- more on the name later -- was originally authored by [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) (2005). From 2005 forward, [Junio Hamano ](https://github.com/gitster)is the core maintainer. As a distributed version control system, Git directories on any computer are a full-fledged repository (complete history and full version-tracking abilities) that is independent of both network access or a central server. Git is free and open-source software, distributed under a [General Public License ](https://www.gnu.org/licenses/gpl-3.0.en.html)(GPL). Such licenses offer the famous four freedoms for users to:
 1. run, 
 1. study, 
 1. share, and 
