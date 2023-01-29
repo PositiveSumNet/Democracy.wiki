@@ -10,12 +10,12 @@ NOVEL USE OF GitHub:  PSN, using GitHub, can support OSINT researchers by offeri
 Additionally, the GitHub Wiki feature can assist a group of OSINT researchers in storing their data, information, drafts, and documents for their private contemplation.  However, the collaborative feature of GitHub can assist OSINT researchers in helping each other share information, leads, tips, as well as interact about higher order questions of understanding -- and explaining -- this complex and coordinated attack on democracy. TLDR? GitHub offers OSINT researchers a 1) safe place to work, archive valuable information in private spaces and 2) collaborate with others in save, achievable spaces. Researchers can then share or publish their work in a number of venues, including personal Substack pages, Mastodon accounts, etc. 
 
 These FAQs will help non-coding PSN friends understand more about GitHub.
-1. What Is Git? Git is the open source,  distributed version control system that GitHub uses. Git is free.
-1. What Is GitHub? GitHub, using Git,  is a cloud-based website service primarily focused on supporting  software developers in storing and managing code. Through Version Control features, developer-teams can track and control changes to their code.
-1. What Is Version Control? Version control systems (VCS) are software tools that assist development teams in managing changes to their source code projects over time.
-1. What is GitHub’s signature strength? Github allows developers from anywhere to collaborate. The platform supports participation and knowledge sharing to benefit a project community.
-1. How can OSINT researchers affiliated with PSN use GitHub?
-1. How much does GitHub cost?  For individuals work, a GitHub personal account is free; , you may collaborate with an infinite number of people on an unlimited number of public repositories with a full feature set and an unlimited number of private repositories with a limited feature set. The Team plan on Github starts at 4 per user per year.
+1. **What Is Git?** Git is the open source,  distributed version control system that GitHub uses. Git is free.
+1. **What Is GitHub?** GitHub, using Git,  is a cloud-based website service primarily focused on supporting  software developers in storing and managing code. Through Version Control features, developer-teams can track and control changes to their code.
+1. **What Is Version Control?** Version control systems (VCS) are software tools that assist development teams in managing changes to their source code projects over time.
+1. **What is GitHub’s signature strength?** Github allows developers from anywhere to collaborate. The platform supports participation and knowledge sharing to benefit a project community.
+1. **How can OSINT researchers affiliated with PSN use GitHub?**
+1.** How much does GitHub cost? ** For individuals work, a GitHub personal account is free; , you may collaborate with an infinite number of people on an unlimited number of public repositories with a full feature set and an unlimited number of private repositories with a limited feature set. The Team plan on Github starts at 4 per user per year.
 
 
 **LONGER DEF**:  What is Github (https://github.com/)?
