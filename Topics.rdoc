@@ -1,3 +1,5 @@
+We'd like your help curating a set of topics, subtopics, and keywords. These will be used to categorize social media content. Please submit an [Issue](https://github.com/PositiveSumNet/Democracy/issues) to make suggestions.
+
 Democracy
   Liberalism: Democrats, liberals
   Authoritarianism: fascis*, nationalis*
