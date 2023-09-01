@@ -7,21 +7,21 @@ Democracy
   CivicEngagement
   KeyElections
   Trumpism: Trump, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, DeSantis
-  WealthyDonors: Koch
+  WealthyDonors: Koch, billionaire
   ElectionIntegrity: voting rights, gerrymander, voter intimidation
 
 Economics
   Bidenomics: positive sum, MMT
-  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum
+  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
   EconomicNews: unemployment, interest rate
 
 HumanRights
   WomensRights: gender equality, women's rights, gender pay gap, domestic violence
-  LGBTQ: LGBT, gay, transgender, lesbian, bisexual
+  LGBTQ: LGBT, gay, transgender, lesbian, bisexual, sexuality, pronouns
   RacialEquality: civil rights, Martin Luther King
   ReligiousTolerance: religion, religious, Christian, Jewish, atheis*
-  ChildWelfare: child abuse, school lunches, sexual abuse
+  ChildWelfare: child abuse, sexual abuse, school lunches
 
 Education
   PublicSchools: public school, school board, charter school, private school
@@ -40,8 +40,8 @@ Healthcare
   AgingWithDignity: Medicare, Medicaid, nursing homes
 
 Environment
-  Climate: climate change, global warming, forest fire*, fossil fuel*
-  Pollution: microplastics, recycling
+  Climate: climate change, global warming, forest fire*, fossil fuel*, CO2, methane, ocean temperature
+  Pollution: microplastics, recycling, air quality
   CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
 
 Geopolitics
@@ -49,32 +49,44 @@ Geopolitics
   China: Taiwan
 
 AnimalWelfare
+  AnimalShelters: animal shelter, dog adoption, cat adoption
+  AnimalTreatment: animal welfare, animal abuse
+  AnimalTraining: animal training, dog trainer
 
 Finance
-  Banks: lending, loans
+  Investing: stock market
+  Banks: lending, loans, banker, banking
+  RealEstate: real estate, mortgage, homeowner
   PrivateEquity: private equity, alternative assets
   VentureCapital: venture capital
   HedgeFunds: hedge fund
 
 Journalism
+  GreatJournalism: journalistic integrity, investigative journalis*, OSINT
   Bothsidesism
   Propaganda
 
 Entertainment
-  Hollywood: writer strike
+  Hollywood: box office, writer strike
   Sports
   FunnyVideos
   AnimalVideos
 
 Science
+  MedicalScience: cancer, Alzheimers
+  Biology
+  Oceanography
+  Astronomy
+  SpaceTravel
 
 History
+  USHistory: 1776, slavery, Civil War, Abraham Lincoln, Reconstruction, Gilded Age, Great Depression, Business Plot, New Deal, FDR, World War, Civil Rights, Vietnam War
 
 Law
-  CourtReformNow
-  GunControl
-  PrisonReform
-  PublicSafety
+  CourtReformNow: SCOTUS, Clarence Thomas, Harlan Crow
+  GunControl: AR-15, school shooting
+  PrisonReform: prison reform
+  PublicSafety: law and order
   OrganizedCrime: RICO, racketeering
   Antitrust: Federal Trade Commission, Lina Khan
 
