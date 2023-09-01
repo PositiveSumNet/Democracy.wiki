@@ -2,24 +2,25 @@ We'd like your help curating a set of topics, subtopics, and keywords. These wil
 
 Democracy
   Liberalism: Democrats, liberals, pro democracy
-  Authoritarianism: fascis*, nationalis*, Putin
   BidenWins: Inflation Reduction Act, Infrastructure Act, deficit reduction, Medicare Price Negotiation
   CivicEngagement: volunteering, fundraising
   Activism: petition, unions, rally
   KeyElections: Biden Harris
-  TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago, January 6
-  Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, proud boys, oath keepers
-  Extremism: Christian nationalis*, white nationalis*, white supremacist
-  PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis
-  WealthyDonors: Koch, billionaire, Citizens United
   ElectionIntegrity: voting rights, gerrymander, voter intimidation, state legislature, 14th Amendment
-  Immigration: border security, immigrant, illegal alien
+
+Authoritarianism
+  Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, proud boys, oath keepers
+  TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago, January 6
+  Extremism: fascis*, nationalis*, Christian nationalis*, white nationalis*, white supremacist
+  PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis, immigration, border security
+  WealthyDonors: Koch, billionaire, Citizens United
+  GlobalAuthoritarians: Putin, Viktor Orban, President Xi
 
 Economics
   Bidenomics: positive sum, infrastructure, care economy
   Inequality: billionaire, minimum wage, scarcity myth
   MMT: modern monetary theory, deficit myth
-  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan, economic freedom
+  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan, economic freedom, gold, crypto
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
   EconomicNews: unemployment, interest rate, deficit, government shutdown, austerity
 
@@ -74,6 +75,7 @@ Finance
   PrivateEquity: private equity, alternative assets
   VentureCapital: venture capital
   HedgeFunds: hedge fund
+  ToxicFinance: dark money, cryptocurrency, kleptocracy
 
 Journalism
   GreatJournalism: journalistic integrity, investigative journalis*
