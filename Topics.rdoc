@@ -2,7 +2,7 @@ We'd like your help curating a set of topics, subtopics, and keywords. These wil
 
 Democracy
   Liberalism: Democrats, liberals, pro democracy
-  BidenWins: Inflation Reduction Act, Infrastructure Act, deficit reduction, Medicare Price Negotiation
+  BidenWins: Inflation Reduction Act, Infrastructure Act, deficit reduction, Medicare Price Negotiation, CHIPS Act, manufacturing jobs
   CivicEngagement: volunteering, fundraising
   Activism: petition, unions, rally
   KeyElections: Biden Harris
@@ -12,6 +12,7 @@ Authoritarianism
   Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, proud boys, oath keepers
   TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago, January 6
   Extremism: fascis*, nationalis*, Christian nationalis*, white nationalis*, white supremacist, political violence
+  TakeoverOfTheGOP: GOP, corruption, NRA, Russia, Koch Network
   PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis, immigration, border security
   WealthyDonors: Koch, billionaire, Citizens United
   GlobalAuthoritarians: Putin, Viktor Orban, President Xi
@@ -31,9 +32,20 @@ HumanRights
   ReligiousTolerance: religion, religious, Christian, Jewish, atheis*
   ChildWelfare: child abuse, sexual abuse, school lunches, trafficking
 
-Education
-  PublicSchools: public school, school board, charter school, private school
-  StudentLoans: student loan
+Environment
+  Climate: climate change, global warming, forest fire*, fossil fuel*, CO2, methane, ocean temperature, Anthropocene
+  Pollution: microplastics, recycling, air quality
+  CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
+  FoodSupply: food supply, food supplies, sustainable farming, drought, permaculture
+  Ecosystems: biodiversity, clean oceans, clean rivers, clean air, extinct
+
+Law
+  CourtReformNow: SCOTUS, Clarence Thomas, Harlan Crow
+  GunControl: AR-15, school shooting
+  PrisonReform: prison reform
+  PublicSafety: law and order
+  OrganizedCrime: RICO, racketeering
+  Antitrust: Federal Trade Commission, Lina Khan
 
 Tech
   BigTech: big tech, Microsoft, Amazon, Google, Facebook
@@ -43,19 +55,19 @@ Tech
   Disinformation: disinformation, misinformation, propaganda
   ArtificialIntelligence: AI safety, artificial intelligence, AI ethics
 
+Education
+  PublicSchools: public school, school board, charter school, private school
+  StudentLoans: student loan
+
 Healthcare
   Pandemic: COVID, masking, vaccine*, booster
   Obamacare: Affordable Care Act
   AffordableDrugs: insulin, Medicare Price Negotiation
   AgingWithDignity: Medicare, Medicaid, nursing homes
 
-Environment
-  Climate: climate change, global warming, forest fire*, fossil fuel*, CO2, methane, ocean temperature
-  Pollution: microplastics, recycling, air quality
-  CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
-  FoodSupply: food supply, food supplies, sustainable farming, drought
-
 Geopolitics
+  GlobalSecurity: NATO, United Nations
+  GlobalTrade: global trade, tarrifs, trade deficit, economic sanctions
   Europe: European Union, Italy, Ireland, Spain, England, United Kingdom, Greece, France, Germany, Baltic, Sweden, Finland, Norway, Brexit
   MiddleEast: Middle East, Israel, Saudi Arabia, Iran, Iraq, Afghanistan, Dubai, Qatar
   Ukraine: Ukraine, Ukrainian, Kyiv, Crimea, Zelensky, Russia, Moscow, Putin
@@ -105,14 +117,8 @@ Science
   Oceanography
   Astronomy
   SpaceTravel
+  Physics
+  Chemistry
 
 History
   USHistory: 1776, slavery, Civil War, Abraham Lincoln, Reconstruction, Gilded Age, Great Depression, Business Plot, New Deal, FDR, World War, Civil Rights, Vietnam War
-
-Law
-  CourtReformNow: SCOTUS, Clarence Thomas, Harlan Crow
-  GunControl: AR-15, school shooting
-  PrisonReform: prison reform
-  PublicSafety: law and order
-  OrganizedCrime: RICO, racketeering
-  Antitrust: Federal Trade Commission, Lina Khan
