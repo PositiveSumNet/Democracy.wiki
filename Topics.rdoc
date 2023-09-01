@@ -15,17 +15,18 @@ Democracy
   Immigration: border security, immigrant, illegal alien
 
 Economics
-  Bidenomics: positive sum, care economy, MMT
+  Bidenomics: positive sum, infrastructure, care economy
+  MMT: modern monetary theory, deficit myth
   Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan, economic freedom
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
-  EconomicNews: unemployment, interest rate
+  EconomicNews: unemployment, interest rate, deficit, government shutdown, austerity
 
 HumanRights
   WomensRights: Dobbs, bodily autonomy, abortion, gender equality, women's rights, gender pay gap, domestic violence
   LGBTQ: LGBT, gay, transgender, lesbian, bisexual, sexuality, pronouns
-  RacialEquality: civil rights, Martin Luther King
+  RacialEquality: racist, racism, civil rights, Martin Luther King
   ReligiousTolerance: religion, religious, Christian, Jewish, atheis*
-  ChildWelfare: child abuse, sexual abuse, school lunches
+  ChildWelfare: child abuse, sexual abuse, school lunches, trafficking
 
 Education
   PublicSchools: public school, school board, charter school, private school
@@ -50,8 +51,11 @@ Environment
   CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
 
 Geopolitics
+  Europe: European Union, Italy, Ireland, Spain, England, United Kingdom, Greece, France, Germany, Baltic, Sweden, Finland, Norway, Brexit
+  MiddleEast: Middle East, Israel, Saudi Arabia, Iran, Iraq, Afghanistan, Dubai, Qatar
   Ukraine: Ukraine, Ukrainian, Kyiv, Crimea, Zelensky, Russia, Moscow, Putin
   China: President Xi, China, Taiwan
+  NorthKorea: North Korea
 
 AnimalWelfare
   AnimalShelters: animal shelter, dog adoption, cat adoption
@@ -67,9 +71,10 @@ Finance
   HedgeFunds: hedge fund
 
 Journalism
-  GreatJournalism: journalistic integrity, investigative journalis*, OSINT
+  GreatJournalism: journalistic integrity, investigative journalis*
   Bothsidesism
   Propaganda
+  OSINT: open source intelligence
 
 Entertainment
   Hollywood: box office, writer strike
