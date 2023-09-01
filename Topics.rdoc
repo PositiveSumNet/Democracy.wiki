@@ -2,13 +2,11 @@ We'd like your help curating a set of topics, subtopics, and keywords. These wil
 
 Democracy
   Liberalism: Democrats, liberals
-  Authoritarianism: fascis*, nationalis*, Putin
+  Authoritarianism: fascis*, nationalis*, Putin, Orban
   BidenWins
   CivicEngagement
   KeyElections
-  CultOfTrump
-  GlobalTrumpism: Orban
-  Demagogues
+  CultOfTrump: Trump
   WealthyDonors: Koch
   ElectionIntegrity: voting rights, gerrymander, voter intimidation
 
@@ -42,7 +40,7 @@ Healthcare
 Environment
   Climate: climate change, global warming, forest fire*, fossil fuel*
   Pollution: microplastics, recycling
-  CleanEnergy: clean energy, wind power, solar
+  CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
 
 Geopolitics
   Ukraine: Russia
