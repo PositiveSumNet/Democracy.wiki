@@ -6,7 +6,7 @@ Democracy
   CivicEngagement: volunteering, fundraising
   Activism: petition, unions, rally
   KeyElections: Biden Harris
-  ElectionIntegrity: voting rights, gerrymander, voter intimidation, state legislature, 14th Amendment
+  ElectionIntegrity: voting rights, redistricting, gerrymander, voter intimidation, state legislature, 14th Amendment
 
 Authoritarianism
   Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, proud boys, oath keepers
