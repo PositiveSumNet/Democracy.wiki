@@ -6,14 +6,15 @@ Democracy
   BidenWins: Inflation Reduction Act, Infrastructure Act, deficit reduction, Medicare Price Negotiation
   CivicEngagement
   KeyElections
-  Trumpism: Trump, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, DeSantis
-  PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist
+  TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago
+  Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy
+  PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis
   WealthyDonors: Koch, billionaire, Citizens United
   ElectionIntegrity: voting rights, gerrymander, voter intimidation, state legislature, 14th Amendment
   Immigration: border security, immigrant, illegal alien
 
 Economics
-  Bidenomics: positive sum, MMT
+  Bidenomics: positive sum, care economy, MMT
   Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
   EconomicNews: unemployment, interest rate
