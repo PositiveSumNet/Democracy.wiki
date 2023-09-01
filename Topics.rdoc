@@ -1,13 +1,14 @@
 We'd like your help curating a set of topics, subtopics, and keywords. These will be used to categorize social media content. Please submit an Issue here (https://github.com/PositiveSumNet/Democracy/issues) to make suggestions.
 
 Democracy
-  Liberalism: Democrats, liberals
+  Liberalism: Democrats, liberals, pro democracy
   Authoritarianism: fascis*, nationalis*, Putin
   BidenWins: Inflation Reduction Act, Infrastructure Act, deficit reduction, Medicare Price Negotiation
   CivicEngagement
   KeyElections
-  TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago
-  Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy
+  TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago, January 6
+  Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, proud boys, oath keepers
+  Extremism: Christian nationalis*, white nationalis*, white supremacist
   PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis
   WealthyDonors: Koch, billionaire, Citizens United
   ElectionIntegrity: voting rights, gerrymander, voter intimidation, state legislature, 14th Amendment
@@ -15,7 +16,7 @@ Democracy
 
 Economics
   Bidenomics: positive sum, care economy, MMT
-  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan
+  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan, economic freedom
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
   EconomicNews: unemployment, interest rate
 
