@@ -2,44 +2,47 @@ We'd like your help curating a set of topics, subtopics, and keywords. These wil
 
 Democracy
   Liberalism: Democrats, liberals
-  Authoritarianism: fascis*, nationalis*
+  Authoritarianism: fascis*, nationalis*, Putin
   BidenWins
   CivicEngagement
   KeyElections
   CultOfTrump
-  GlobalTrumpism
+  GlobalTrumpism: Orban
   Demagogues
   WealthyDonors: Koch
   ElectionIntegrity: voting rights, gerrymander, voter intimidation
 
 Economics
-  Bidenomics: MMT
-  Neoliberalism
-  Libertarianism: Milton Friedman
+  Bidenomics: positive sum, MMT
+  Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
+  EconomicNews: unemployment, interest rate
 
 HumanRights
-  WomensRights
-  LGBTQ
-  RacialEquality
-  ReligiousTolerance
-  ChildWelfare
+  WomensRights: gender equality, women's rights, gender pay gap, domestic violence
+  LGBTQ: LGBT, gay, transgender, lesbian, bisexual
+  RacialEquality: civil rights, Martin Luther King
+  ReligiousTolerance: religion, Christian, Jewish, atheis*
+  ChildWelfare: child abuse, school lunches, sexual abuse
 
 Education
-  PublicSchools
-  StudentLoans
+  PublicSchools: public school, school board, charter school, private school
+  StudentLoans: student loan
 
 Tech
   Longtermism: TESCREAL, longtermis*
-  Disinformation: disinformation, misinformation
+  Disinformation: disinformation, misinformation, propaganda
 
 Healthcare
-  COVID
-  Obamacare
-  AffordableDrugs
+  COVID: COVID, masking
+  Obamacare: Affordable Care Act
+  AffordableDrugs: insulin
   AgingWithDignity: Medicare, Medicaid, nursing homes
 
 Environment
+  Climate: climate change, global warming, forest fire*, fossil fuel*
+  Pollution: microplastics, recycling
+  CleanEnergy: clean energy, wind power, solar
 
 Geopolitics
   Ukraine: Russia
