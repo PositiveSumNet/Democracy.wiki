@@ -16,6 +16,7 @@ Democracy
 
 Economics
   Bidenomics: positive sum, infrastructure, care economy
+  Inequality: billionaire, minimum wage, scarcity myth
   MMT: modern monetary theory, deficit myth
   Libertarianism: Milton Friedman, neoliberalism, scarcity myth, zero sum, Reagan, economic freedom
   SocialSafetyNet: affordable housing, social security, Medicare, Medicaid, pension, retirement
@@ -40,7 +41,7 @@ Tech
   Disinformation: disinformation, misinformation, propaganda
 
 Healthcare
-  COVID: COVID, masking, vaccine*
+  Pandemic: COVID, masking, vaccine*, booster
   Obamacare: Affordable Care Act
   AffordableDrugs: insulin, Medicare Price Negotiation
   AgingWithDignity: Medicare, Medicaid, nursing homes
