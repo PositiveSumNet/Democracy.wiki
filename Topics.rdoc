@@ -27,7 +27,7 @@ Economics
 HumanRights
   WomensRights: Dobbs, bodily autonomy, abortion, gender equality, women's rights, gender pay gap, domestic violence
   LGBTQ: LGBT, gay, transgender, lesbian, bisexual, sexuality, pronouns
-  RacialEquality: racist, racism, civil rights, Martin Luther King
+  RacialEquality: racist, racism, civil rights, Martin Luther King, BLM, BIPOC
   ReligiousTolerance: religion, religious, Christian, Jewish, atheis*
   ChildWelfare: child abuse, sexual abuse, school lunches, trafficking
 
@@ -81,6 +81,7 @@ Journalism
   GreatJournalism: journalistic integrity, investigative journalis*
   Bothsidesism
   Propaganda
+  DebunkingBigLies: Hunter Biden, Biden Crime Family, election integrity
   OSINT: open source intelligence
 
 Entertainment
