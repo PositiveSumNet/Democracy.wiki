@@ -7,8 +7,10 @@ Democracy
   CivicEngagement
   KeyElections
   Trumpism: Trump, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, DeSantis
-  WealthyDonors: Koch, billionaire
-  ElectionIntegrity: voting rights, gerrymander, voter intimidation
+  PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist
+  WealthyDonors: Koch, billionaire, Citizens United
+  ElectionIntegrity: voting rights, gerrymander, voter intimidation, state legislature, 14th Amendment
+  Immigration: border security, immigrant, illegal alien
 
 Economics
   Bidenomics: positive sum, MMT
@@ -17,7 +19,7 @@ Economics
   EconomicNews: unemployment, interest rate
 
 HumanRights
-  WomensRights: gender equality, women's rights, gender pay gap, domestic violence
+  WomensRights: Dobbs, bodily autonomy, abortion, gender equality, women's rights, gender pay gap, domestic violence
   LGBTQ: LGBT, gay, transgender, lesbian, bisexual, sexuality, pronouns
   RacialEquality: civil rights, Martin Luther King
   ReligiousTolerance: religion, religious, Christian, Jewish, atheis*
@@ -28,15 +30,16 @@ Education
   StudentLoans: student loan
 
 Tech
-  BigTech: big tech, Microsoft, Amazon, Google
-  SocialMedia: social media, Twitter, Elon, Musk, Zuckerberg, Peter Thiel, Mastodon
+  BigTech: big tech, Microsoft, Amazon, Google, Facebook
+  SurveillanceCapitalism: surveillance capitalism, Cambridge Analytica, data privacy, GDPR
+  SocialMedia: social media, Twitter, Elon, Musk, Zuckerberg, Peter Thiel, Mastodon, Spoutible, Threads, Facebook, enshittification
   Longtermism: TESCREAL, longtermis*
   Disinformation: disinformation, misinformation, propaganda
 
 Healthcare
-  COVID: COVID, masking
+  COVID: COVID, masking, vaccine*
   Obamacare: Affordable Care Act
-  AffordableDrugs: insulin
+  AffordableDrugs: insulin, Medicare Price Negotiation
   AgingWithDignity: Medicare, Medicaid, nursing homes
 
 Environment
@@ -45,8 +48,8 @@ Environment
   CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
 
 Geopolitics
-  Ukraine: Russia
-  China: Taiwan
+  Ukraine: Ukraine, Ukrainian, Kyiv, Crimea, Zelensky, Russia, Moscow, Putin
+  China: President Xi, China, Taiwan
 
 AnimalWelfare
   AnimalShelters: animal shelter, dog adoption, cat adoption
