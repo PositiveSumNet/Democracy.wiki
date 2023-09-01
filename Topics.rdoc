@@ -11,11 +11,12 @@ Democracy
 Authoritarianism
   Trumpism: Trump, MAGA, GOP, Republican, Tucker Carlson, Fox News, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, proud boys, oath keepers
   TrumpCrimes: Trump, Giuliani, Fani Willis, Jack Smith, Mar a Lago, January 6
-  Extremism: fascis*, nationalis*, Christian nationalis*, white nationalis*, white supremacist, political violence
+  Extremism: fascist, fascism, nationalist, nationalism, supremacist, political violence
   TakeoverOfTheGOP: GOP, corruption, NRA, Russia, Koch Network
-  PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis, immigration, border security
+  PoliticsOfDivision: critical race theory, wokeism, book ban, fascist, fascism, tribalism, Marxist, DeSantis, immigration, border security
   WealthyDonors: Koch, billionaire, Citizens United
   IlliberalismGlobally: Putin, Viktor Orban, President Xi
+  Cults: undue influence, qanon, pizzagate
 
 Economics
   Bidenomics: positive sum, infrastructure, care economy
@@ -26,14 +27,14 @@ Economics
   EconomicNews: unemployment, interest rate, deficit, government shutdown, austerity
 
 HumanRights
-  WomensRights: Dobbs, bodily autonomy, abortion, gender equality, women's rights, gender pay gap, domestic violence
+  WomensRights: Dobbs, bodily autonomy, abortion, gender equality, women's rights, gender pay gap, domestic violence, patriarchy, misogyny, misogynist
   LGBTQ: LGBT, gay, transgender, lesbian, bisexual, sexuality, pronouns
   RacialEquality: racist, racism, civil rights, Martin Luther King, BLM, BIPOC
-  ReligiousTolerance: religion, religious, Christian, Jewish, atheis*
+  ReligiousTolerance: religion, religious, Christian, Jewish, atheist, atheism
   ChildWelfare: child abuse, sexual abuse, school lunches, trafficking
 
 Environment
-  Climate: climate change, global warming, forest fire*, fossil fuel*, CO2, methane, ocean temperature, Anthropocene
+  Climate: climate change, global warming, forest fire, fossil fuel, CO2, methane, ocean temperature, Anthropocene
   Pollution: microplastics, recycling, air quality
   CleanEnergy: clean energy, wind power, solar, renewables, electric vehicles
   FoodSupply: food supply, food supplies, sustainable farming, drought, permaculture
@@ -51,7 +52,7 @@ Tech
   BigTech: big tech, Microsoft, Amazon, Google, Facebook
   SurveillanceCapitalism: surveillance capitalism, Cambridge Analytica, data privacy, GDPR
   SocialMedia: social media, Twitter, Elon, Musk, Zuckerberg, Peter Thiel, Mastodon, Spoutible, Threads, Facebook, enshittification
-  Longtermism: TESCREAL, longtermis*, AGI
+  Longtermism: TESCREAL, longtermist, longtermism, AGI
   Disinformation: disinformation, misinformation, propaganda
   ArtificialIntelligence: AI safety, artificial intelligence, AI ethics
 
@@ -60,7 +61,7 @@ Education
   StudentLoans: student loan
 
 Healthcare
-  Pandemic: COVID, masking, vaccine*, booster
+  Pandemic: COVID, masking, vaccine, booster
   Obamacare: Affordable Care Act
   AffordableDrugs: insulin, Medicare Price Negotiation
   AgingWithDignity: Medicare, Medicaid, nursing homes
@@ -90,7 +91,7 @@ Finance
   ToxicFinance: dark money, cryptocurrency, kleptocracy
 
 Journalism
-  GreatJournalism: journalistic integrity, investigative journalis*
+  GreatJournalism: journalistic integrity, investigative journalism, investigative journalist
   Bothsidesism
   Propaganda
   DebunkingBigLies: Hunter Biden, Biden Crime Family, election integrity
