@@ -3,7 +3,7 @@ We'd like your help curating a set of topics, subtopics, and keywords. These wil
 Democracy
   Liberalism: Democrats, liberals
   Authoritarianism: fascis*, nationalis*, Putin
-  BidenWins
+  BidenWins: Inflation Reduction Act, Infrastructure Act, deficit reduction
   CivicEngagement
   KeyElections
   Trumpism: Trump, GOP, Republican, Tucker Carlson, Fox News, Viktor Orban, Flynn, Roger Stone, Steve Bannon, Vivek Ramaswamy, DeSantis
