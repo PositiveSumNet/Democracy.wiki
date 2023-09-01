@@ -15,7 +15,7 @@ Authoritarianism
   TakeoverOfTheGOP: GOP, corruption, NRA, Russia, Koch Network
   PoliticsOfDivision: critical race theory, wokeism, book ban*, fascis*, Marxist, DeSantis, immigration, border security
   WealthyDonors: Koch, billionaire, Citizens United
-  GlobalAuthoritarians: Putin, Viktor Orban, President Xi
+  IlliberalismGlobally: Putin, Viktor Orban, President Xi
 
 Economics
   Bidenomics: positive sum, infrastructure, care economy
